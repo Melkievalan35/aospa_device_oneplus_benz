@@ -1,0 +1,16 @@
+diff --git a/scripts/check_boot_jars/package_allowed_list.txt b/scripts/check_boot_jars/package_allowed_list.txt
+index d977db4..43b4e29 100644
+--- a/scripts/check_boot_jars/package_allowed_list.txt
++++ b/scripts/check_boot_jars/package_allowed_list.txt
+@@ -219,3 +219,11 @@ com\.google\.wear\..*
+ # Packages used for display offload in Wear OS
+ vendor\.google_clockwork\.displayoffload3
+ vendor\.google_clockwork\.displayoffload3\..*
++
++###################################################
++# OPLUS framework stubs (hardware/oplus/oplus-fwk)
++com\.oplus\..*
++com\.color\.inner\.view
++net\.oneplus\..*
++oplus\..*
++vendor\.oplus\..*

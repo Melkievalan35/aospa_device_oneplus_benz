@@ -1,0 +1,12 @@
+diff --git a/qmaa/Android.bp b/qmaa/Android.bp
+index cf7d03d0e..db11c7d35 100644
+--- a/qmaa/Android.bp
++++ b/qmaa/Android.bp
+@@ -1,7 +1,4 @@
+ soong_namespace {
+-    imports: [
+-        "hardware/qcom-caf/sm8550",
+-    ],
+ }
+ 
+ composer_srcs = ["*.cpp"]

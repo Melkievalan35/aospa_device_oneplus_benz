@@ -1,0 +1,11 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+// Defaults used by Lineage's SM8550 audio HALs, normally provided by
+// hardware/qcom-caf/common. Must stay outside any Soong namespace.
+
+cc_defaults {
+    name: "android_hardware_qtiaudio_config_defaults",
+    compile_multilib: "64",
+}
